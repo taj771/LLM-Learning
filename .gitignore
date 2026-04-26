@@ -1,0 +1,20 @@
+# Cloned external repo — has its own git
+LLMs-from-scratch/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Secrets / env
+.env
+*.key
